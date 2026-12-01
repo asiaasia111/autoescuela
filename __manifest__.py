@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "autoescuela",
+    'name': "Gestión de autoescuela",
 
-    'summary': "Short (1 phrase/line) summary of the module's purpose",
+    'summary': "Gestión de autoescuela ",
 
     'description': """
-Long description of module's purpose
+    Esto es un módulo de pruebas para una gestión de autoescuela.
     """,
 
-    'author': "My Company",
+    'author': "Asia",
     'website': "https://www.yourcompany.com",
 
     # Categories can be used to filter modules in modules listing
@@ -30,5 +30,7 @@ Long description of module's purpose
     'demo': [
         'demo/demo.xml',
     ],
+    # Indicamos que trata de una aplicación:
+    'application': True,
 }
 
