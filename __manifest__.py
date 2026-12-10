@@ -25,7 +25,7 @@
         'security/ir.model.access.csv',
         'views/views.xml',
         'views/templates.xml',
-        'data/ir_sequence_data.xml', # Para la secuencia.
+        'data/autoescuela_sequence.xml', # Para la secuencia.
     ],
     # only loaded in demonstration mode
     'demo': [
